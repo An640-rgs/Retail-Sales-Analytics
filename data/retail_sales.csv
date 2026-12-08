@@ -1,0 +1,17 @@
+
+Order_ID,Date,Product,Category,Region,Quantity,Unit_Price,Profit
+1001,2026-01-05,Laptop,Electronics,North,2,50000,10000
+1002,2026-01-08,Mobile,Electronics,South,5,20000,12000
+1003,2026-01-12,Chair,Furniture,East,4,5000,4000
+1004,2026-02-03,Table,Furniture,West,3,8000,4500
+1005,2026-02-10,Headphones,Electronics,North,10,2000,5000
+1006,2026-02-15,Laptop,Electronics,East,1,50000,5000
+1007,2026-03-02,Mobile,Electronics,West,8,20000,18000
+1008,2026-03-11,Chair,Furniture,South,6,5000,6000
+1009,2026-03-18,Table,Furniture,North,2,8000,2500
+1010,2026-04-05,Headphones,Electronics,East,15,2000,7500
+1011,2026-04-12,Laptop,Electronics,South,2,50000,12000
+1012,2026-04-20,Mobile,Electronics,North,4,20000,9000
+1013,2026-05-03,Chair,Furniture,West,5,5000,4500
+1014,2026-05-14,Table,Furniture,East,4,8000,6000
+1015,2026-05-22,Headphones,Electronics,South,12,2000,6000
